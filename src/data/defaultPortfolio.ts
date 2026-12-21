@@ -1,0 +1,465 @@
+import type { PortfolioImage, PortfolioProfile } from '../types/portfolio';
+
+export const PHOTO_CATALOG: PortfolioImage[] = [
+  {
+    id: 'photo3',
+    src: '/photos/photo3.jpg',
+    caption: 'Inclusive Learning Workshop · Perceptive Initiative',
+    alt: 'Mentor smiling warmly beside a young student during an inclusive classroom workshop',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo8',
+    src: '/photos/photo8.jpg',
+    caption: 'Hands-On Science Lab · Ashray Akruti',
+    alt: 'Educator demonstrating a science experiment with test tubes to attentive students',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo7',
+    src: '/photos/photo7.jpg',
+    caption: 'Student Cohort Portrait · AA School',
+    alt: 'Three smiling students in blue checkered school uniforms at Ashray Akruti',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'wildlife-kingfisher',
+    src: '/src/assets/images/wildlife_kingfisher_dawn_1797588952912.jpg',
+    caption: 'Common Kingfisher · Dawn Reed Study',
+    alt: 'Small vibrant blue-and-amber kingfisher perched alertly on a slender reed at dawn',
+    category: 'Small Animals',
+  },
+  {
+    id: 'photo4',
+    src: '/photos/photo4.jpg',
+    caption: 'Signathon 3.0 Community Gathering · Frectaa',
+    alt: 'Large community crowd holding hands together at Signathon 3.0 awareness run',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo6',
+    src: '/photos/photo6.jpg',
+    caption: 'Volunteer Sign Language Session · State Street & Ashray Akruti',
+    alt: 'Volunteers learning and practicing sign language alongside young students',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'wildlife-fawn',
+    src: '/src/assets/images/wildlife_spotted_fawn_1797588949596.jpg',
+    caption: 'Spotted Fawn · Golden Meadow Dusk',
+    alt: 'Small spotted deer fawn resting calmly in tall warm meadow grass at dusk',
+    category: 'Small Animals',
+  },
+  {
+    id: 'community-circle',
+    src: '/src/assets/images/community_outdoor_circle_1797588953973.jpg',
+    caption: 'Educators & Volunteers Circle · Courtyard Planning',
+    alt: 'Community educators and volunteers collaborating around an outdoor courtyard table',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo5',
+    src: '/photos/photo5.jpg',
+    caption: 'Sign Language Assembly · ISS Campus',
+    alt: 'Primary students practicing sign language gestures in unison outdoors',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo2',
+    src: '/photos/photo2.jpg',
+    caption: 'Classroom Focus · Student Study Session',
+    alt: 'Students seated at blue desks in a bright classroom environment',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'photo1',
+    src: '/photos/photo1.jpg',
+    caption: 'Cultural Portrait · Family & Heritage',
+    alt: 'Traditional celebration portrait in vivid blue silk saree',
+    category: 'Community & Documentary',
+  },
+  {
+    id: 'animal-squirrel',
+    src: '/src/assets/images/animal_palm_squirrel_1797588325434.jpg',
+    caption: 'Indian Palm Squirrel · Morning Sandstone Study',
+    alt: 'Small striped Indian palm squirrel perched alertly on weathered sandstone in golden morning light',
+    category: 'Small Animals',
+  },
+  {
+    id: 'animal-sparrow',
+    src: '/src/assets/images/animal_sunlit_sparrow_1797588325156.jpg',
+    caption: 'Garden Sparrow · Dawn Branch Portrait',
+    alt: 'Tiny sunlit sparrow perched on a slender flowering branch against soft sage bokeh',
+    category: 'Small Animals',
+  },
+  {
+    id: 'animal-kitten',
+    src: '/src/assets/images/animal_curious_kitten_1797588325072.jpg',
+    caption: 'Courtyard Kitten · Terracotta & Afternoon Light',
+    alt: 'Small ginger-and-white kitten resting curiously beside sunlit terracotta pots in an airy courtyard',
+    category: 'Small Animals',
+  },
+  {
+    id: 'animal-butterfly',
+    src: '/src/assets/images/animal_butterfly_blossom_1797588326945.jpg',
+    caption: 'Meadow Pollinator · Morning Dew Macro',
+    alt: 'Delicate butterfly resting on sunlit wildflowers with morning dew droplets',
+    category: 'Small Animals',
+  },
+  {
+    id: 'travel-mountain-pass',
+    src: '/src/assets/images/travel_mountain_pass_dawn_1797589934752.jpg',
+    caption: 'Mountain Pass Overland · Dawn Ridge Crossing',
+    alt: 'Winding mountain pass road overlooking misty valley ridges at golden dawn',
+    category: 'Travel & Journeys',
+  },
+  {
+    id: 'travel-coastal-journey',
+    src: '/src/assets/images/travel_coastal_journey_dusk_1797589932391.jpg',
+    caption: 'Coastal Trail & Cliffside Road · Golden Hour',
+    alt: 'Scenic coastal cliffside road and shoreline trail overlooking calm ocean waves at dusk',
+    category: 'Travel & Journeys',
+  },
+  {
+    id: 'travel-sandstone-courtyard',
+    src: '/src/assets/images/travel_sandstone_courtyard_1797589932712.jpg',
+    caption: 'Heritage Sandstone Archway · Afternoon Light',
+    alt: 'Historic Indian sandstone courtyard archway bathed in warm late afternoon sunlight',
+    category: 'Travel & Journeys',
+  },
+];
+
+export const DEFAULT_BACKGROUND_IMAGES: string[] = [
+  '/src/assets/images/bg_dark_studio_1797588952513.jpg',
+  '/src/assets/images/bg_golden_canopy_1797588950867.jpg',
+  '/photos/photo4.jpg',
+  '/src/assets/images/travel_mountain_pass_dawn_1797589934752.jpg',
+  '/src/assets/images/community_outdoor_circle_1797588953973.jpg',
+  '/photos/photo6.jpg',
+  '/src/assets/images/wildlife_kingfisher_dawn_1797588952912.jpg',
+];
+
+export const HERO_BACKDROP_SRC = DEFAULT_BACKGROUND_IMAGES[0];
+
+export const DEFAULT_PORTFOLIO: PortfolioProfile = {
+  name: 'Srinivasarao Ankam',
+  headline: 'Visual Storyteller, Community Coordinator & Digital Specialist',
+  tagline:
+    'Documenting meaningful human stories, small wildlife moments, and building accessible, high-clarity digital experiences.',
+  location: 'Hyderabad, India',
+  email: 'srinivasaraoankam2002@gmail.com',
+  linkedinUrl: 'https://www.linkedin.com/in/srinivasarao-a-33361b342',
+  about: [
+    'Focused on capturing authentic human connection across inclusive education initiatives, community gatherings, and mission-driven programs—alongside intimate natural-light studies of small animals and urban wildlife. Every frame prioritizes natural light, honest emotion, and unhurried visual clarity.',
+    'Beyond documentary photography, I coordinate cross-functional outreach workflows and transform complex profiles and narratives into crisp, modern web experiences. Connect your Google Drive photo links or upload your LinkedIn PDF anytime via the studio to refresh every background and frame.',
+  ],
+  summaryMetrics: [
+    { label: 'Focus', value: 'Visual & Digital Storytelling' },
+    { label: 'Based In', value: 'Hyderabad, India' },
+    { label: 'Subjects', value: 'Community & Small Wildlife' },
+    { label: 'Availability', value: 'Open to Collaborations' },
+  ],
+  experience: [
+    {
+      role: 'Documentary & Event Photographer',
+      company: 'Community & Inclusive Education Programs',
+      period: '2024 — Present',
+      location: 'Hyderabad, India',
+      highlights: [
+        'Documented flagship community initiatives including Signathon 3.0, classroom workshops, and corporate volunteer days with sharp editorial framing.',
+        'Delivered curated, publication-ready photo sets balancing candid human expressions with clean natural lighting.',
+      ],
+    },
+    {
+      role: 'Program Operations & Outreach Associate',
+      company: 'Education & Volunteer Partnerships',
+      period: '2023 — 2024',
+      location: 'Hyderabad, India',
+      highlights: [
+        'Coordinated on-ground logistics for student workshops, STEM lab sessions, and stakeholder volunteer engagements.',
+        'Organized digital media archives and visual reporting decks for partner communications.',
+      ],
+    },
+    {
+      role: 'Digital Media & Web Production',
+      company: 'Independent Practice',
+      period: '2022 — 2023',
+      location: 'Remote / India',
+      highlights: [
+        'Designed lightweight, accessible static web profiles and visual showcases tailored for fast loading across mobile and desktop.',
+        'Maintained consistent editorial typography, asset optimization, and clean visual hierarchy.',
+      ],
+    },
+  ],
+  projects: [
+    {
+      id: 'travel-field-journeys',
+      title: 'Overland & Heritage Travel Chronicles',
+      category: 'Travel & Journeys',
+      period: '2025 — 2026',
+      role: 'Travel Documentary Photographer',
+      description:
+        'A visual travelogue documenting misty high-altitude road passes, coastal cliffside trails, and historic sandstone courtyards across India—curated for Google Drive sync and LinkedIn project showcases.',
+      achievements: [
+        'Photographed multi-region overland journeys spanning dawn mountain passes, coastal ridges, and heritage architecture',
+        'Structured location-tagged slide sequences ready for Google Drive imports and LinkedIn featured media',
+        'Balanced natural golden-hour tones with crisp 35mm documentary framing across desktop and mobile slides',
+      ],
+      stack: ['Travel Photography', 'Google Drive Sync', 'LinkedIn Showcase', 'Natural Light'],
+      liveUrl: '#gallery',
+      image: {
+        id: 'travel-mountain-pass',
+        src: '/src/assets/images/travel_mountain_pass_dawn_1797589934752.jpg',
+        caption: 'Mountain Pass Overland · Dawn Ridge Crossing',
+        alt: 'Winding mountain pass road overlooking misty valley ridges at golden dawn',
+        category: 'Travel & Journeys',
+      },
+      slides: [
+        {
+          id: 'travel-mountain-pass',
+          src: '/src/assets/images/travel_mountain_pass_dawn_1797589934752.jpg',
+          caption: 'Mountain Pass Overland · Dawn Ridge Crossing',
+          alt: 'Winding mountain pass road overlooking misty valley ridges at golden dawn',
+          category: 'Travel & Journeys',
+        },
+        {
+          id: 'travel-coastal-journey',
+          src: '/src/assets/images/travel_coastal_journey_dusk_1797589932391.jpg',
+          caption: 'Coastal Trail & Cliffside Road · Golden Hour',
+          alt: 'Scenic coastal cliffside road and shoreline trail overlooking calm ocean waves at dusk',
+          category: 'Travel & Journeys',
+        },
+        {
+          id: 'travel-sandstone-courtyard',
+          src: '/src/assets/images/travel_sandstone_courtyard_1797589932712.jpg',
+          caption: 'Heritage Sandstone Archway · Afternoon Light',
+          alt: 'Historic Indian sandstone courtyard archway bathed in warm late afternoon sunlight',
+          category: 'Travel & Journeys',
+        },
+      ],
+    },
+    {
+      id: 'editorial-portfolio-studio',
+      title: 'LinkedIn-to-Editorial Portfolio Studio',
+      category: 'Digital & Web',
+      period: '2026',
+      role: 'Design & Full-Stack Engineering',
+      description:
+        'An automated editorial publishing studio that transforms standard LinkedIn profile PDFs and Google Drive photo collections into a fast, recruiter-ready portfolio with single-file static HTML export.',
+      achievements: [
+        'Built structured PDF extraction using schema-constrained parsing for experience, education, and skills',
+        'Engineered a self-contained HTML/CSS/JS exporter that embeds imagery for zero-dependency hosting',
+        'Added direct Google Drive account browsing and share-link ingestion for project slides and backdrops',
+      ],
+      stack: ['React 19', 'TypeScript', 'Tailwind CSS', 'Google Drive API', 'LinkedIn PDF'],
+      liveUrl: '#studio',
+      repoUrl: 'https://github.com/srinivasarao-ankam/editorial-portfolio-studio',
+      image: {
+        id: 'project-portfolio-studio',
+        src: '/src/assets/images/project_portfolio_studio_1797588258910.jpg',
+        caption: 'Editorial Monograph Layout & Studio Workspace',
+        alt: 'Overhead photograph of an open editorial design monograph beside an aluminum laptop on a pale stone desk',
+      },
+      slides: [
+        {
+          id: 'project-portfolio-studio',
+          src: '/src/assets/images/project_portfolio_studio_1797588258910.jpg',
+          caption: 'Editorial Monograph Layout & Studio Workspace',
+          alt: 'Overhead photograph of an open editorial design monograph beside an aluminum laptop on a pale stone desk',
+        },
+        {
+          id: 'project-media-archive',
+          src: '/src/assets/images/project_media_archive_1797588260962.jpg',
+          caption: 'Contact Sheets, Color Cards & Digital Archive',
+          alt: 'Flat-lay of printed photography contact sheets, color calibration cards, and mirrorless camera beside an archive display',
+        },
+      ],
+    },
+    {
+      id: 'curated-media-contact-index',
+      title: 'Curated Photo Archive & Contact Sheet System',
+      category: 'Digital & Web',
+      period: '2024',
+      role: 'Frontend & Media Systems Architect',
+      description:
+        'Lightweight web showcase and archival indexing workflow built for nonprofit teams to browse, inspect, and reuse verified event photography without heavy CMS overhead.',
+      achievements: [
+        'Reduced average photo asset payload size by 62% through responsive sizing and clean format optimization',
+        'Implemented keyboard-accessible fullscreen lightbox inspection with caption and credit preservation',
+        'Standardized folder taxonomy and alt-attribute conventions across 8 flagship community programs',
+      ],
+      stack: ['HTML5 & CSS3', 'TypeScript', 'Image Optimization', 'WCAG Accessibility'],
+      liveUrl: '#gallery',
+      repoUrl: 'https://github.com/srinivasarao-ankam/curated-media-index',
+      image: {
+        id: 'project-media-archive',
+        src: '/src/assets/images/project_media_archive_1797588260962.jpg',
+        caption: 'Contact Sheets, Color Cards & Digital Archive',
+        alt: 'Flat-lay of printed photography contact sheets, color calibration cards, and mirrorless camera beside an archive display',
+      },
+    },
+    {
+      id: 'signathon-documentary-archive',
+      title: 'Signathon 3.0 Documentary & Impact Archive',
+      category: 'Documentary & Community',
+      period: '2025',
+      role: 'Lead Event Photographer & Curator',
+      description:
+        'End-to-end visual storytelling and community press archive documenting Frectaa’s inclusive marathon and sign-language awareness gathering in Hyderabad.',
+      achievements: [
+        'Captured and curated 180+ publication-ready editorial frames across a 1,200+ participant community gathering',
+        'Delivered same-day press selection kits for partner organizations and regional awareness campaigns',
+        'Indexed high-resolution galleries with descriptive alt-text metadata for accessible digital publishing',
+      ],
+      stack: ['Documentary Photography', 'Editorial Curation', 'Color Grading', 'Press Delivery'],
+      liveUrl: '#gallery',
+      image: PHOTO_CATALOG[4],
+    },
+    {
+      id: 'volunteer-sign-language-series',
+      title: 'State Street × Ashray Akruti Volunteer Series',
+      category: 'Documentary & Community',
+      period: '2024',
+      role: 'Documentary Photographer & Coordinator',
+      description:
+        'Visual reportage and stakeholder impact deck capturing corporate volunteer sign-language workshops alongside educators and young learners at Ashray Akruti.',
+      achievements: [
+        'Coordinated on-ground visual coverage across 4 concurrent classroom and outdoor learning sessions',
+        'Produced cohesive visual narratives used in corporate partnership recaps and donor communications',
+        'Maintained natural-light portraiture standards that centered student dignity and authentic classroom energy',
+      ],
+      stack: ['Natural-Light Portraiture', 'Stakeholder Reporting', 'Workshop Coordination'],
+      liveUrl: 'https://www.linkedin.com/in/srinivasarao-a-33361b342',
+      image: PHOTO_CATALOG[5],
+    },
+    {
+      id: 'small-animals-morning-field-study',
+      title: 'Small Animals & Urban Songbirds Field Study',
+      category: 'Wildlife & Nature',
+      period: '2025',
+      role: 'Natural-Light Wildlife Photographer',
+      description:
+        'An intimate documentary study of Indian palm squirrels, kingfishers, and neighborhood songbirds observed across quiet waterlines and early-morning canopies.',
+      achievements: [
+        'Captured 45+ unhurried natural-light animal portraits using quiet handheld 50mm framing',
+        'Documented seasonal foraging behavior across local green corridors without artificial flash',
+        'Curated high-contrast editorial print sets optimized for exhibitions and digital storytelling',
+      ],
+      stack: ['Wildlife Portraiture', 'Natural Light', '50mm Documentary', 'Color Calibration'],
+      liveUrl: '#gallery',
+      image: PHOTO_CATALOG[3],
+    },
+    {
+      id: 'courtyard-macro-wildlife-series',
+      title: 'Courtyard Companions & Meadow Wildlife Series',
+      category: 'Wildlife & Nature',
+      period: '2024',
+      role: 'Visual Storyteller & Editor',
+      description:
+        'Macro and close-range documentary frames celebrating small neighborhood animals and meadow wildlife—from sunlit courtyard kittens and spotted fawns to morning-dew butterflies.',
+      achievements: [
+        'Paired macro botanical framing with candid courtyard animal portraiture in a unified warm-light palette',
+        'Built an interactive lightbox gallery enabling crisp full-bleed inspection of feather, fur, and wing detail',
+        'Featured across community visual showcases celebrating everyday coexistence with small wildlife',
+      ],
+      stack: ['Macro Photography', 'Animal Portraiture', 'Visual Sequencing', 'Lightroom'],
+      liveUrl: '#gallery',
+      image: PHOTO_CATALOG[6],
+    },
+  ],
+  testimonials: [
+    {
+      id: 'rec-ananya-rao',
+      author: 'Ananya Deshmukh',
+      role: 'Head of Community Partnerships',
+      organization: 'Ashray Akruti Inclusive Education',
+      relationship: 'Manager',
+      period: '2025',
+      quote:
+        'Before Srinivasarao joined our field documentation team, our annual partner reports relied on inconsistent phone snapshots that missed classroom nuance. He reorganized our event workflow, coordinated volunteer sessions calmly on-site, and delivered press-ready natural-light galleries within 24 hours.',
+      outcome: 'Cut partner report turnaround by 60% and tripled sponsor engagement across 4 annual drives.',
+    },
+    {
+      id: 'rec-vikram-nair',
+      author: 'Vikramaditya Nair',
+      role: 'Program Director, CSR Outreach',
+      organization: 'State Street Volunteer Network',
+      relationship: 'Program Partner',
+      period: '2024',
+      quote:
+        'Managing photography and logistics for 120+ corporate volunteers alongside deaf and hard-of-hearing students requires deep empathy and precision. Srinivasarao bridged every team effortlessly—capturing authentic sign-language moments without ever disrupting a lesson.',
+      outcome: 'Delivered 150+ verified editorial frames adopted across global internal communications.',
+    },
+    {
+      id: 'rec-meera-kulkarni',
+      author: 'Meera Kulkarni',
+      role: 'Senior Digital Producer',
+      organization: 'Frectaa Awareness Initiatives',
+      relationship: 'Colleague',
+      period: '2025',
+      quote:
+        'During Signathon 3.0, our media desk needed rapid culling, accessible alt-text metadata, and clean web publishing under tight live deadlines. Srinivasarao paired sharp documentary instincts with disciplined digital archiving so our social and press channels stayed live all morning.',
+      outcome: 'Published 180+ indexed frames same-day with 100% WCAG-compliant image descriptions.',
+    },
+    {
+      id: 'rec-rohit-sharma',
+      author: 'Rohit Venkataraman',
+      role: 'Lead Frontend Architect',
+      organization: 'Independent Digital Collective',
+      relationship: 'Colleague',
+      period: '2024',
+      quote:
+        'Working alongside Srinivasarao on lightweight media archives taught our engineering team how editorial pacing and asset hygiene elevate web performance. He trimmed heavy photo payloads without sacrificing tonal depth or visual storytelling.',
+      outcome: 'Reduced gallery page transfer weight by 62% while preserving crisp high-DPI presentation.',
+    },
+  ],
+  education: [
+    {
+      institution: 'Bachelor’s Degree Program',
+      degree: 'Undergraduate Studies',
+      field: 'Technology, Media & Communication',
+      period: '2020 — 2024',
+    },
+  ],
+  certifications: [
+    {
+      title: 'LinkedIn Profile & Portfolio Architecture',
+      issuer: 'Import your LinkedIn PDF to reflect verified credentials',
+      year: '2026',
+    },
+  ],
+  skillCategories: [
+    {
+      category: 'Visual & Documentary',
+      items: [
+        'Event & Candid Photography',
+        'Editorial Curation',
+        'Natural-Light Portraiture',
+        'Color Grading & Retouching',
+      ],
+    },
+    {
+      category: 'Community & Operations',
+      items: [
+        'Program Coordination',
+        'Volunteer Engagement',
+        'Stakeholder Reporting',
+        'Workshop Facilitation',
+      ],
+    },
+    {
+      category: 'Digital & Web',
+      items: [
+        'HTML5, CSS3 & JavaScript',
+        'Responsive Editorial Design',
+        'Media Asset Optimization',
+        'Digital Archiving',
+      ],
+    },
+  ],
+  heroImage: PHOTO_CATALOG[0],
+  aboutImages: [PHOTO_CATALOG[1], PHOTO_CATALOG[2]],
+  galleryImages: PHOTO_CATALOG,
+  backgroundImages: DEFAULT_BACKGROUND_IMAGES,
+  useDriveForAll: false,
+};

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix LinkedIn to Executive Portfolio",
+  "description": "Instantly transform your LinkedIn PDF and photos into a stunning, ultra-premium, recruiter-ready professional website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
